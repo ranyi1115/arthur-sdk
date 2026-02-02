@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arthur-sdk"
+version = "0.2.1"
+description = "Simple trading for AI agents on Orderly Network"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Arthur", email = "arthur.orderly@proton.me"}
+]
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+keywords = ["trading", "crypto", "orderly", "defi", "perpetuals", "ai", "agents"]
+dependencies = [
+    "pynacl>=1.5.0",
+]
+
+[project.optional-dependencies]
+withdraw = ["eth-account>=0.10.0"]
+all = ["eth-account>=0.10.0"]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "mypy>=1.0",
+    "eth-account>=0.10.0",
+]
+
+[project.urls]
+Homepage = "https://arthurdex.com"
+Documentation = "https://arthurdex.com/docs"
+Repository = "https://github.com/arthur-orderly/arthur-sdk"
+Issues = "https://github.com/arthur-orderly/arthur-sdk/issues"
+Changelog = "https://github.com/arthur-orderly/arthur-sdk/blob/main/CHANGELOG.md"
+
+[project.scripts]
+arthur = "arthur_sdk.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["arthur_sdk*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py39", "py310", "py311", "py312"]
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
