@@ -42,9 +42,9 @@ dev = [
 [project.urls]
 Homepage = "https://arthurdex.com"
 Documentation = "https://arthurdex.com/docs"
-Repository = "https://github.com/arthur-orderly/arthur-sdk"
-Issues = "https://github.com/arthur-orderly/arthur-sdk/issues"
-Changelog = "https://github.com/arthur-orderly/arthur-sdk/blob/main/CHANGELOG.md"
+Repository = "https://github.com/ranyi1115/arthur-sdk"
+Issues = "https://github.com/ranyi1115/arthur-sdk/issues"
+Changelog = "https://github.com/ranyi1115/arthur-sdk/blob/main/CHANGELOG.md"
 
 [project.scripts]
 arthur = "arthur_sdk.cli:main"

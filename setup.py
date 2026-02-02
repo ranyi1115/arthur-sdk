@@ -13,13 +13,13 @@ setup(
     description="Simple trading for AI agents on Orderly Network",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/arthur-orderly/arthur-sdk",
+    url="https://github.com/ranyi1115/arthur-sdk",
     project_urls={
         "Homepage": "https://arthurdex.com",
         "Documentation": "https://arthurdex.com/docs",
-        "Repository": "https://github.com/arthur-orderly/arthur-sdk",
-        "Issues": "https://github.com/arthur-orderly/arthur-sdk/issues",
-        "Changelog": "https://github.com/arthur-orderly/arthur-sdk/blob/main/CHANGELOG.md",
+        "Repository": "https://github.com/ranyi1115/arthur-sdk",
+        "Issues": "https://github.com/ranyi1115/arthur-sdk/issues",
+        "Changelog": "https://github.com/ranyi1115/arthur-sdk/blob/main/CHANGELOG.md",
     },
     packages=find_packages(),
     classifiers=[
